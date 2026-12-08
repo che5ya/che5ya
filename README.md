@@ -6,15 +6,15 @@
 
 I build practical systems at the intersection of software, hardware, and industrial automation. I started my career in web publishing and systems integration (SI) service planning, moved into frontend and backend development, and now work in factory automation.
 
-My work spans requirements analysis, system design, software development, equipment integration, on-site installation, commissioning, testing, and validation. Vue.js remains my primary frontend framework.
+My work spans requirements analysis, system design, software development, equipment integration, on-site installation, commissioning, testing, and validation.
 
 ## Technical Skills
 
 | Area | Experience and Technologies |
 | --- | --- |
 | Industrial Automation | PLCs, sensors, industrial communication, equipment integration, data acquisition |
-| Frontend Development | JavaScript, Vue.js (2/3), jQuery, HTML, CSS, SPAs, B2B applications and dashboards |
-| Backend & Desktop Development | Go, go-astilectron, data processing, system integration |
+| Frontend Development | JavaScript, React, Vue.js (2/3), jQuery, HTML, CSS, SPAs, B2B applications and dashboards |
+| Backend & Desktop Development | Python, Go, go-astilectron, data processing, system integration |
 | Service & UI Design | Requirements analysis, service planning, wireframing, prototyping, UI implementation |
 | Software Engineering | Web standards, accessibility, cross-browser compatibility, refactoring, unit testing |
 | Development Environments | Windows, macOS, Linux, cross-compilation, ARM32 application porting |
