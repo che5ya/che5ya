@@ -1,110 +1,97 @@
-# About che5ya
+# che5ya
+
+**English** | [한국어](README.ko.md)
 
 **Factory Automation Engineer · Software Developer**
 
-웹 퍼블리셔와 SI 서비스 기획자로 시작하여, Vue.js를 중심으로 프론트엔드 및 백엔드 개발 업무를 해왔습니다. 현재는 공장자동화(FA) 엔지니어로 일하고 있습니다.
+I build practical systems at the intersection of software, hardware, and industrial automation. I started my career in web publishing and systems integration (SI) service planning, moved into frontend and backend development, and now work in factory automation.
 
-소프트웨어 개발에만 업무 영역을 한정하지 않습니다. 시스템 기획과 설계부터 소프트웨어 개발, 설비 연동, 현장 작업 및 공사, 시험과 검증에 이르기까지 필요한 일을 두루 수행합니다.
+My work spans requirements analysis, system design, software development, equipment integration, on-site installation, commissioning, testing, and validation. Vue.js remains my primary frontend framework.
 
-여전히 웹 개발과 소프트웨어 엔지니어링에 관심이 많으며, 소프트웨어와 하드웨어가 맞닿는 영역에서 새로운 기술을 익히고 문제를 해결하는 것을 좋아합니다.
+## Technical Skills
 
-## 소개
+| Area | Experience and Technologies |
+| --- | --- |
+| Industrial Automation | PLCs, sensors, industrial communication, equipment integration, data acquisition |
+| Frontend Development | JavaScript, Vue.js (2/3), jQuery, HTML, CSS, SPAs, B2B applications and dashboards |
+| Backend & Desktop Development | Go, go-astilectron, data processing, system integration |
+| Service & UI Design | Requirements analysis, service planning, wireframing, prototyping, UI implementation |
+| Software Engineering | Web standards, accessibility, cross-browser compatibility, refactoring, unit testing |
+| Development Environments | Windows, macOS, Linux, cross-compilation, ARM32 application porting |
 
-### 공장자동화 및 시스템 엔지니어링
+## Professional Experience
 
-- 산업 현장에서 필요한 자동화 시스템의 기획, 설계, 개발 및 구축 업무를 수행합니다.
-- PLC, 센서, 산업용 통신 등 현장 설비와 소프트웨어를 연동하고, 데이터를 수집하고 활용하는 시스템을 다룹니다.
-- 프론트엔드와 백엔드 개발뿐만 아니라 장비 설치, 현장 공사, 시운전, 시험 및 트러블슈팅 등 현장 업무에도 참여합니다.
-- 개발 환경에서의 동작뿐 아니라 실제 운영 환경에서의 안정성, 유지보수성과 실용성을 중요하게 생각합니다.
+### SensingPlus (센싱플러스)
 
-### 소프트웨어 개발
+**Factory Automation Engineer** · Mar 2024 – Present
 
-- Vue.js를 주력으로 사용해 왔으며, B2B 웹 서비스, 관리자 페이지, 대시보드 및 데스크톱 애플리케이션 개발 경험이 있습니다.
-- 웹 프론트엔드를 기반으로 백엔드, 데이터 처리 및 시스템 연동 등으로 개발 영역을 확장해 왔습니다.
-- 웹 표준, 접근성, 크로스 브라우징, 코드 가독성과 유지보수성을 중요하게 생각합니다.
-- 리팩토링과 테스트를 통해 기존 소프트웨어의 구조와 품질을 개선하는 데 관심이 많습니다.
-- Windows, macOS, Linux 등 다양한 운영체제에서 개발 환경을 구성하고 업무를 수행할 수 있습니다.
+- Design, develop, and deploy industrial automation systems and related software.
+- Integrate PLCs, sensors, and industrial equipment with software systems for data acquisition and processing.
+- Participate in equipment installation, on-site engineering, commissioning, testing, validation, and troubleshooting.
+- Focus on reliability, maintainability, and practical operation in industrial environments.
 
-### 서비스 기획 및 설계
+### CareSquare (케어스퀘어)
 
-- SI 서비스 기획 경험을 바탕으로 프로젝트 초기 기획, 요구사항 분석, 화면 설계 및 와이어프레임 기반 프로토타이핑을 수행할 수 있습니다.
-- 웹 퍼블리싱 경험을 바탕으로 디자인 시안을 충실하게 구현하고, 별도의 디자인 시안이 없는 경우에도 필요한 UI를 설계하고 제작할 수 있습니다.
-- 기획, UX/UI 디자인, 개발, QA 및 현장 엔지니어링 등 서로 다른 업무 영역의 요구사항을 이해하고 조율하는 데 익숙합니다.
+**Frontend Developer** · May 2021 – Dec 2023
 
-### 일하는 방식
+- **I'm Fine Doctor (아임파인 닥터)**
+  - Frontend development using Vue.js (CDN, Vue 2/3 SPAs) and go-astilectron.
+  - Development of core desktop application functionality using go-astilectron.
+  - Backend development in Go.
+- **DoseEase (도즈이즈)**
+  - Frontend development using Vue.js 2 SPAs.
 
-- 기술의 원리와 기본을 이해하고, 문제의 원인을 파악한 뒤 해결하는 것을 중요하게 생각합니다.
-- 특정 기술이나 직무의 경계에 얽매이기보다, 문제 해결에 필요한 지식과 도구를 익히고 활용합니다.
-- 원칙과 책임감을 중시하며, 경험과 지식을 활용해 동료를 돕고 주어진 기한 내에 문제를 해결하는 것을 좋아합니다.
+### INETCOP (아이넷캅)
 
-## 경력
+**Frontend Developer** · Apr 2018 – Apr 2021
 
-### 2024.03 ~ 현재 | 센싱플러스
+- Modernized the company website and internal services by migrating from jQuery to Vue.js.
+- **OnAV Enterprise** — frontend development using Vue.js 2 SPAs.
+- **OnAppScan** — service planning, UI design, and frontend development using Vue.js 2 SPAs.
 
-**공장자동화 엔지니어 (Factory Automation Engineer)**
+### Early Career
 
-- 산업 자동화 시스템 및 관련 소프트웨어 개발
-- 현장 설비와 소프트웨어 간 시스템 통합 및 연동
-- 현장 작업, 시스템 구축, 시험 및 검증
+**Web Publisher & SI Service Planner** · Aug 2015 – Jul 2017
 
-### 2021.05 ~ 2023.12 | 케어스퀘어
+- Web publishing, service planning, requirements analysis, and wireframe-based prototyping.
+- Translation of design specifications into functional user interfaces.
 
-**프론트엔드 개발자**
+## Open Source Projects
 
-- 아임파인 닥터 서비스 개발
-  - 프론트엔드 개발 (Vue.js CDN, Vue.js 2/3 SPA, go-astilectron 기반)
-  - 데스크톱 애플리케이션 백본 기능 개발 (go-astilectron)
-  - 백엔드 개발 (Go)
-- 도즈이즈 서비스 프론트엔드 개발 (Vue.js 2 SPA)
+| Project | Description | Technical Focus |
+| --- | --- | --- |
+| [CoreTools](https://github.com/che5ya/coretools) | A modular JavaScript utility library and successor to makeasy | JavaScript, tree shaking, chaining API, unit testing |
+| [Rift86](https://github.com/che5ya/Rift86) | A user-mode x86 emulator and Win32 compatibility runtime for legacy Windows on ARM32 | x86 instruction emulation, PE32 loading, Win32 API bridging, ARM32 cross-compilation |
 
-### 2018.04 ~ 2021.04 | 아이넷캅
+### [CoreTools](https://github.com/che5ya/coretools)
 
-**프론트엔드 개발자**
+A collection of reusable utilities for validation, type conversion, arrays, objects, strings, dates, and times, organized into logical modules. It supports browser and module-based environments, tree shaking, and a Lodash-style chaining API.
 
-- jQuery 기반 회사 홈페이지 및 사내 서비스의 Vue.js 기반 개선 및 전환
-- OnAV Enterprise 서비스 프론트엔드 개발 (Vue.js 2 SPA)
-- OnAppScan 서비스 기획, 설계, 디자인 및 프론트엔드 개발 (Vue.js 2 SPA)
+The project emphasizes readability, reusability, maintainability, and unit testing.
 
-### 2015.08 ~ 2017.07
+### [Rift86](https://github.com/che5ya/Rift86)
 
-**웹 퍼블리셔 및 SI 서비스 기획자**
+An ongoing effort to run legacy 32-bit x86 Windows desktop applications on ARM32 Windows without a guest Windows installation, starting with the original Microsoft Surface RT running Windows RT 8.1.
 
-## 개인 개발 프로젝트
+Building on Win86emu, the project focuses on replacing its execution engine, implementing x86 instruction handling, PE32 loading, and Win32 API bridging, and validating behavior against native x86 Windows.
 
-### [CoreTools (coretools)](https://github.com/che5ya/coretools)
+On a first-generation Surface RT, Rift86 has passed archive creation and extraction workflows with 7-Zip 25.01 and a Korean text editing workflow with Notepad2 4.2.25. Broader application compatibility remains under development.
 
-기존 makeasy 프로젝트를 계승한 JavaScript 유틸리티 라이브러리입니다. 개발 과정에서 반복적으로 사용하던 함수들을 모아 재사용할 수 있도록 구성하고 있습니다.
+## Engineering Principles
 
-- 데이터 검증, 형 변환, 배열, 객체, 문자열, 날짜 및 시간 처리 등의 유틸리티 제공
-- 카테고리 기반 모듈 구조 및 Tree-shaking 지원
-- Lodash 스타일의 Chaining API 제공
-- 브라우저와 모듈 기반 개발 환경 지원
-- 코드의 재사용성, 가독성, 유지보수성 및 단위 테스트를 중시
+- Understand the fundamentals and identify root causes before choosing a solution.
+- Prioritize readable, maintainable, and reliable software through refactoring and testing.
+- Collaborate across service planning, design, development, QA, and field engineering.
+- Take ownership of problems, share knowledge, and deliver within practical constraints.
 
-### [VLC for Windows ARM32 (vlc-rt)](https://github.com/che5ya/vlc-rt)
+## Interests
 
-Microsoft Surface RT 및 Surface 2와 같은 Windows ARM32 기기에서 기존 Qt 인터페이스의 VLC 데스크톱 버전을 사용할 수 있도록 하는 비공식 포팅 프로젝트입니다.
+- Legacy computing, Windows RT, ARM32, and application porting.
+- Cross-compilation, Linux, home servers, and alternative CPU architectures, including IBM POWER3.
+- Restoring and extending the useful life of older hardware and operating systems.
+- Art, the humanities, and learning through hands-on experimentation.
 
-- VLC 3.0.24 기반 ARM32 크로스 컴파일 및 배포 패키지 구성
-- 빌드 스크립트, 의존성 관리, 빌드 문서 및 실기기 시험 기록 관리
-- Surface RT 1세대에서 Windows RT 8.1 및 Windows 10 RT Enterprise (Build 15035) 동작 시험 완료
-- Surface 2 등 다른 ARM32 기기는 향후 검증 대상
-
-VideoLAN의 공식 릴리스가 아닌 개인 프로젝트이며, 현재 시험용 빌드를 공개하고 있습니다.
-
-## 취미 및 관심사
-
-최근에는 Microsoft Surface RT를 비롯한 구형 Windows ARM32 기기와 레거시 운영체제에 관심이 많습니다. 지원이 종료된 플랫폼에서도 기존 오픈소스 소프트웨어를 다시 사용할 수 있도록 크로스 컴파일, 애플리케이션 포팅 및 실기기 검증을 진행하고 있습니다.
-
-- Windows RT 8.1 및 Windows 10 RT 환경의 ARM32 네이티브 애플리케이션 포팅
-- 구형 컴퓨터 및 운영체제의 복원과 활용
-- 리눅스, 홈 서버, 다양한 CPU 아키텍처 및 레거시 컴퓨팅 환경
-
-이전에는 IBM POWER3 워크스테이션을 활용한 홈 서버 구축에 관심이 많았으나, 전력 소비가 만만치 않아 현재는 잠시 쉬어가고 있습니다.
-
-개발과 컴퓨터 외에도 예술, 인문학 등 다양한 분야에 관심을 두고 있으며, 새로운 것을 배우고 직접 시도하는 것을 좋아합니다.
-
-## 연락처
+## Contact
 
 - Email: [che5ya@naver.com](mailto:che5ya@naver.com)
 - Discord ID: `101125021228871680`
